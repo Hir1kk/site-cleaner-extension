@@ -1,0 +1,440 @@
+{
+  "extName": {
+    "message": "Точка очистки"
+  },
+  "extDescription": {
+    "message": "Очистка cookies и хранилищ текущего сайта по категориям: быстрые наборы, снимок для отката, исключения, горячая клавиша."
+  },
+  "commandClean": {
+    "message": "Очистить выбранные данные текущего сайта"
+  },
+  "type_cookies": {
+    "message": "Cookies"
+  },
+  "typeDetail_cookies": {
+    "message": "Файлы входа и настройки сайта"
+  },
+  "type_localStorage": {
+    "message": "Local Storage"
+  },
+  "typeDetail_localStorage": {
+    "message": "Постоянные данные сайта"
+  },
+  "type_sessionStorage": {
+    "message": "Session Storage"
+  },
+  "typeDetail_sessionStorage": {
+    "message": "Данные открытой вкладки"
+  },
+  "type_cache": {
+    "message": "HTTP-кэш"
+  },
+  "typeDetail_cache": {
+    "message": "Загруженные ресурсы сайта"
+  },
+  "type_cacheStorage": {
+    "message": "Cache Storage"
+  },
+  "typeDetail_cacheStorage": {
+    "message": "Кэши веб-приложения"
+  },
+  "type_indexedDB": {
+    "message": "IndexedDB"
+  },
+  "typeDetail_indexedDB": {
+    "message": "Локальные базы данных"
+  },
+  "type_serviceWorkers": {
+    "message": "Service Workers"
+  },
+  "typeDetail_serviceWorkers": {
+    "message": "Регистрации фоновых скриптов"
+  },
+  "type_fileSystems": {
+    "message": "Файлы сайта"
+  },
+  "typeDetail_fileSystems": {
+    "message": "Файловое хранилище сайта"
+  },
+  "preset_logout": {
+    "message": "Выйти"
+  },
+  "presetDetail_logout": {
+    "message": "Cookies, Local и Session Storage, IndexedDB"
+  },
+  "preset_cache": {
+    "message": "Только кэш"
+  },
+  "presetDetail_cache": {
+    "message": "Кэши и Service Workers, перезагрузка без кэша"
+  },
+  "preset_full": {
+    "message": "Полный сброс"
+  },
+  "presetDetail_full": {
+    "message": "Все категории"
+  },
+  "unitB": {
+    "message": "Б"
+  },
+  "unitKB": {
+    "message": "КБ"
+  },
+  "unitMB": {
+    "message": "МБ"
+  },
+  "unitGB": {
+    "message": "ГБ"
+  },
+  "siteDetecting": {
+    "message": "Определяем сайт…"
+  },
+  "theme": {
+    "message": "Тема"
+  },
+  "themeChange": {
+    "message": "Сменить тему"
+  },
+  "themeCurrent": {
+    "message": "Тема: $p1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "themeSystem": {
+    "message": "Системная"
+  },
+  "themeLight": {
+    "message": "Светлая"
+  },
+  "themeDark": {
+    "message": "Тёмная"
+  },
+  "settings": {
+    "message": "Настройки"
+  },
+  "back": {
+    "message": "Назад"
+  },
+  "ipTitle": {
+    "message": "Публичный IP по данным ipify"
+  },
+  "ipDetecting": {
+    "message": "Определяем…"
+  },
+  "copyIp": {
+    "message": "Скопировать IP"
+  },
+  "ipRegionTitle": {
+    "message": "Примерное местоположение по IP"
+  },
+  "ipRegionDetecting": {
+    "message": "Определяем регион…"
+  },
+  "ipUnavailable": {
+    "message": "Недоступен"
+  },
+  "regionUnavailable": {
+    "message": "Регион недоступен"
+  },
+  "copyFailed": {
+    "message": "Не удалось скопировать IP."
+  },
+  "geoNoData": {
+    "message": "$p1$ — нет данных",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "geoTimeout": {
+    "message": "тайм-аут"
+  },
+  "geoError": {
+    "message": "ошибка запроса или ответа"
+  },
+  "allCategories": {
+    "message": "Все категории"
+  },
+  "selectionCount": {
+    "message": "$p1$ из $p2$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "cookieNote": {
+    "message": "Cookies домена могут быть общими для его поддоменов."
+  },
+  "clearSelected": {
+    "message": "Очистить выбранное"
+  },
+  "restore": {
+    "message": "Вернуть"
+  },
+  "emptyTitle": {
+    "message": "Здесь нечего очищать"
+  },
+  "emptyText": {
+    "message": "Откройте сайт по HTTP или HTTPS."
+  },
+  "sThisSite": {
+    "message": "Этот сайт"
+  },
+  "whitelistTitle": {
+    "message": "В исключениях"
+  },
+  "whitelistHint": {
+    "message": "Только ручная очистка из этого меню"
+  },
+  "closeCleanTitle": {
+    "message": "Очищать при закрытии"
+  },
+  "closeCleanHint": {
+    "message": "Когда закрыта последняя вкладка сайта"
+  },
+  "widgetTitle": {
+    "message": "Плавающая кнопка"
+  },
+  "widgetHint": {
+    "message": "Кнопка очистки на странице сайта"
+  },
+  "sCleanup": {
+    "message": "Очистка"
+  },
+  "reloadTitle": {
+    "message": "Перезагружать вкладку"
+  },
+  "reloadHint": {
+    "message": "Без кэша, если выбран HTTP-кэш"
+  },
+  "closeMenu": {
+    "message": "Закрывать меню после очистки"
+  },
+  "autoTitle": {
+    "message": "Очищать при открытии меню"
+  },
+  "autoHint": {
+    "message": "На любом сайте, кроме исключений"
+  },
+  "backupTitle": {
+    "message": "Снимок перед очисткой"
+  },
+  "backupHint": {
+    "message": "Cookies и Local Storage можно вернуть"
+  },
+  "subTitle": {
+    "message": "Cookies поддоменов"
+  },
+  "subHint": {
+    "message": "Всего домена, а не только этого адреса"
+  },
+  "protTitle": {
+    "message": "Защищённые данные"
+  },
+  "protHint": {
+    "message": "Хранилища установленных веб-приложений"
+  },
+  "sInterface": {
+    "message": "Интерфейс"
+  },
+  "showIpTitle": {
+    "message": "Показывать IP и регион"
+  },
+  "showIpHint": {
+    "message": "Запрос к ipify, IP.SB и FreeIPAPI"
+  },
+  "shortcutTitle": {
+    "message": "Горячая клавиша"
+  },
+  "shortcutChange": {
+    "message": "Изменить"
+  },
+  "shortcutNone": {
+    "message": "Не назначена"
+  },
+  "sWhitelist": {
+    "message": "Исключения"
+  },
+  "whitelistEmpty": {
+    "message": "Пока пусто. Сайт можно добавить в разделе «Этот сайт»."
+  },
+  "whitelistRemove": {
+    "message": "Убрать из исключений"
+  },
+  "whitelistStatus": {
+    "message": "Сайт в исключениях: автоочистка отключена."
+  },
+  "restoreSameDay": {
+    "message": "Вернуть cookies и Local Storage из снимка в $p1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "restoreOtherDay": {
+    "message": "Вернуть cookies и Local Storage из снимка от $p1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "cleaning": {
+    "message": "Очищаем данные…"
+  },
+  "restoring": {
+    "message": "Восстанавливаем данные…"
+  },
+  "noReply": {
+    "message": "Расширение не ответило."
+  },
+  "countUnavailable": {
+    "message": "Количество недоступно"
+  },
+  "countFound": {
+    "message": "Найдено: $p1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "storageUsage": {
+    "message": "Хранилища: $p1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "noSite": {
+    "message": "Нет сайта"
+  },
+  "pageKind": {
+    "message": "$p1$-страница",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "showCookies": {
+    "message": "Показать cookies"
+  },
+  "hideCookies": {
+    "message": "Скрыть cookies"
+  },
+  "noCookies": {
+    "message": "Cookies нет."
+  },
+  "cookieSession": {
+    "message": "сессия"
+  },
+  "cookieUntil": {
+    "message": "до $p1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "cookieUnnamed": {
+    "message": "(без имени)"
+  },
+  "cookieDelete": {
+    "message": "Удалить cookie"
+  },
+  "errTabChanged": {
+    "message": "Вкладка сменила сайт или недоступна. Откройте расширение снова."
+  },
+  "errCookieStore": {
+    "message": "Хранилище cookies вкладки недоступно."
+  },
+  "errCookiesLeft": {
+    "message": "Часть cookies осталась или была создана сайтом повторно."
+  },
+  "errCookieGone": {
+    "message": "Cookie уже удалён."
+  },
+  "errDocChanged": {
+    "message": "Документ вкладки сменился или недоступен."
+  },
+  "errNoSnapshot": {
+    "message": "Снимок для этого сайта не найден."
+  },
+  "restored": {
+    "message": "Восстановлено: cookies — $p1$, записей Local Storage — $p2$.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "restoreFailed": {
+    "message": "Не удалось восстановить cookies: $p1$.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "errCleanupRunning": {
+    "message": "Очистка этого сайта уже идёт."
+  },
+  "errWhitelisted": {
+    "message": "Сайт в исключениях: очистка доступна только вручную из меню расширения."
+  },
+  "errNoCategory": {
+    "message": "Выберите хотя бы одну категорию."
+  },
+  "snapshotFailed": {
+    "message": "Снимок сохранить не удалось."
+  },
+  "cleanNotConfirmed": {
+    "message": "Очистка не подтверждена."
+  },
+  "cleanPartial": {
+    "message": "Очистка выполнена частично."
+  },
+  "checkCategories": {
+    "message": "Проверьте категории: $p1$.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "cleanedNoReload": {
+    "message": "Данные очищены. Вкладку не удалось перезагрузить."
+  },
+  "cleanDone": {
+    "message": "Очистка завершена."
+  },
+  "errWidgetOff": {
+    "message": "Виджет отключён для этого сайта."
+  },
+  "menuSelected": {
+    "message": "Очистить выбранные категории"
+  },
+  "widgetLabel": {
+    "message": "Очистить данные сайта"
+  },
+  "widgetBusy": {
+    "message": "Очистка…"
+  },
+  "widgetUnavailable": {
+    "message": "Расширение недоступно"
+  }
+}

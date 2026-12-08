@@ -1,0 +1,440 @@
+{
+  "extName": {
+    "message": "Site Cleaner"
+  },
+  "extDescription": {
+    "message": "Clear cookies and storage of the current site by category: presets, snapshot restore, exclusions, hotkey."
+  },
+  "commandClean": {
+    "message": "Clear the selected data of the current site"
+  },
+  "type_cookies": {
+    "message": "Cookies"
+  },
+  "typeDetail_cookies": {
+    "message": "Login and site preference files"
+  },
+  "type_localStorage": {
+    "message": "Local Storage"
+  },
+  "typeDetail_localStorage": {
+    "message": "Persistent site data"
+  },
+  "type_sessionStorage": {
+    "message": "Session Storage"
+  },
+  "typeDetail_sessionStorage": {
+    "message": "Data of the open tab"
+  },
+  "type_cache": {
+    "message": "HTTP cache"
+  },
+  "typeDetail_cache": {
+    "message": "Downloaded site resources"
+  },
+  "type_cacheStorage": {
+    "message": "Cache Storage"
+  },
+  "typeDetail_cacheStorage": {
+    "message": "Web app caches"
+  },
+  "type_indexedDB": {
+    "message": "IndexedDB"
+  },
+  "typeDetail_indexedDB": {
+    "message": "Local databases"
+  },
+  "type_serviceWorkers": {
+    "message": "Service Workers"
+  },
+  "typeDetail_serviceWorkers": {
+    "message": "Background script registrations"
+  },
+  "type_fileSystems": {
+    "message": "Site files"
+  },
+  "typeDetail_fileSystems": {
+    "message": "Site file storage"
+  },
+  "preset_logout": {
+    "message": "Log out"
+  },
+  "presetDetail_logout": {
+    "message": "Cookies, Local and Session Storage, IndexedDB"
+  },
+  "preset_cache": {
+    "message": "Cache only"
+  },
+  "presetDetail_cache": {
+    "message": "Caches and Service Workers, reload bypassing the cache"
+  },
+  "preset_full": {
+    "message": "Full reset"
+  },
+  "presetDetail_full": {
+    "message": "All categories"
+  },
+  "unitB": {
+    "message": "B"
+  },
+  "unitKB": {
+    "message": "KB"
+  },
+  "unitMB": {
+    "message": "MB"
+  },
+  "unitGB": {
+    "message": "GB"
+  },
+  "siteDetecting": {
+    "message": "Detecting site…"
+  },
+  "theme": {
+    "message": "Theme"
+  },
+  "themeChange": {
+    "message": "Change theme"
+  },
+  "themeCurrent": {
+    "message": "Theme: $p1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "themeSystem": {
+    "message": "System"
+  },
+  "themeLight": {
+    "message": "Light"
+  },
+  "themeDark": {
+    "message": "Dark"
+  },
+  "settings": {
+    "message": "Settings"
+  },
+  "back": {
+    "message": "Back"
+  },
+  "ipTitle": {
+    "message": "Public IP as reported by ipify"
+  },
+  "ipDetecting": {
+    "message": "Detecting…"
+  },
+  "copyIp": {
+    "message": "Copy IP"
+  },
+  "ipRegionTitle": {
+    "message": "Approximate location by IP"
+  },
+  "ipRegionDetecting": {
+    "message": "Detecting region…"
+  },
+  "ipUnavailable": {
+    "message": "Unavailable"
+  },
+  "regionUnavailable": {
+    "message": "Region unavailable"
+  },
+  "copyFailed": {
+    "message": "Could not copy the IP."
+  },
+  "geoNoData": {
+    "message": "$p1$ — no data",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "geoTimeout": {
+    "message": "timeout"
+  },
+  "geoError": {
+    "message": "request or response error"
+  },
+  "allCategories": {
+    "message": "All categories"
+  },
+  "selectionCount": {
+    "message": "$p1$ of $p2$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "cookieNote": {
+    "message": "A domain’s cookies may be shared with its subdomains."
+  },
+  "clearSelected": {
+    "message": "Clear selected"
+  },
+  "restore": {
+    "message": "Restore"
+  },
+  "emptyTitle": {
+    "message": "Nothing to clean here"
+  },
+  "emptyText": {
+    "message": "Open a site over HTTP or HTTPS."
+  },
+  "sThisSite": {
+    "message": "This site"
+  },
+  "whitelistTitle": {
+    "message": "Excluded"
+  },
+  "whitelistHint": {
+    "message": "Manual cleanup from this menu only"
+  },
+  "closeCleanTitle": {
+    "message": "Clean on close"
+  },
+  "closeCleanHint": {
+    "message": "When the last tab of the site is closed"
+  },
+  "widgetTitle": {
+    "message": "Floating button"
+  },
+  "widgetHint": {
+    "message": "A cleanup button on the site’s page"
+  },
+  "sCleanup": {
+    "message": "Cleanup"
+  },
+  "reloadTitle": {
+    "message": "Reload the tab"
+  },
+  "reloadHint": {
+    "message": "Bypassing cache if HTTP cache is selected"
+  },
+  "closeMenu": {
+    "message": "Close the menu after cleanup"
+  },
+  "autoTitle": {
+    "message": "Clean when the menu opens"
+  },
+  "autoHint": {
+    "message": "On any site except excluded ones"
+  },
+  "backupTitle": {
+    "message": "Snapshot before cleanup"
+  },
+  "backupHint": {
+    "message": "Cookies and Local Storage can be restored"
+  },
+  "subTitle": {
+    "message": "Subdomain cookies"
+  },
+  "subHint": {
+    "message": "The whole domain, not just this address"
+  },
+  "protTitle": {
+    "message": "Protected data"
+  },
+  "protHint": {
+    "message": "Storage of installed web apps"
+  },
+  "sInterface": {
+    "message": "Interface"
+  },
+  "showIpTitle": {
+    "message": "Show IP and region"
+  },
+  "showIpHint": {
+    "message": "Queries ipify, IP.SB and FreeIPAPI"
+  },
+  "shortcutTitle": {
+    "message": "Keyboard shortcut"
+  },
+  "shortcutChange": {
+    "message": "Change"
+  },
+  "shortcutNone": {
+    "message": "Not set"
+  },
+  "sWhitelist": {
+    "message": "Exclusions"
+  },
+  "whitelistEmpty": {
+    "message": "Nothing here yet. Add a site in the “This site” section."
+  },
+  "whitelistRemove": {
+    "message": "Remove from exclusions"
+  },
+  "whitelistStatus": {
+    "message": "Site is excluded: automatic cleanup is off."
+  },
+  "restoreSameDay": {
+    "message": "Restore cookies and Local Storage from the snapshot taken at $p1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "restoreOtherDay": {
+    "message": "Restore cookies and Local Storage from the snapshot of $p1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "cleaning": {
+    "message": "Cleaning data…"
+  },
+  "restoring": {
+    "message": "Restoring data…"
+  },
+  "noReply": {
+    "message": "The extension did not respond."
+  },
+  "countUnavailable": {
+    "message": "Count unavailable"
+  },
+  "countFound": {
+    "message": "Found: $p1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "storageUsage": {
+    "message": "Storage: $p1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "noSite": {
+    "message": "No site"
+  },
+  "pageKind": {
+    "message": "$p1$ page",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "showCookies": {
+    "message": "Show cookies"
+  },
+  "hideCookies": {
+    "message": "Hide cookies"
+  },
+  "noCookies": {
+    "message": "No cookies."
+  },
+  "cookieSession": {
+    "message": "session"
+  },
+  "cookieUntil": {
+    "message": "until $p1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "cookieUnnamed": {
+    "message": "(unnamed)"
+  },
+  "cookieDelete": {
+    "message": "Delete cookie"
+  },
+  "errTabChanged": {
+    "message": "The tab changed its site or is unavailable. Open the extension again."
+  },
+  "errCookieStore": {
+    "message": "The tab’s cookie store is unavailable."
+  },
+  "errCookiesLeft": {
+    "message": "Some cookies remain or were created again by the site."
+  },
+  "errCookieGone": {
+    "message": "The cookie is already deleted."
+  },
+  "errDocChanged": {
+    "message": "The tab’s document changed or is unavailable."
+  },
+  "errNoSnapshot": {
+    "message": "No snapshot found for this site."
+  },
+  "restored": {
+    "message": "Restored: cookies — $p1$, Local Storage entries — $p2$.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "restoreFailed": {
+    "message": "Failed to restore cookies: $p1$.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "errCleanupRunning": {
+    "message": "This site is already being cleaned."
+  },
+  "errWhitelisted": {
+    "message": "The site is excluded: cleanup is only available manually from the extension menu."
+  },
+  "errNoCategory": {
+    "message": "Select at least one category."
+  },
+  "snapshotFailed": {
+    "message": "Could not save the snapshot."
+  },
+  "cleanNotConfirmed": {
+    "message": "Cleanup was not confirmed."
+  },
+  "cleanPartial": {
+    "message": "Cleanup was partially done."
+  },
+  "checkCategories": {
+    "message": "Check these categories: $p1$.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "cleanedNoReload": {
+    "message": "Data cleared. The tab could not be reloaded."
+  },
+  "cleanDone": {
+    "message": "Cleanup complete."
+  },
+  "errWidgetOff": {
+    "message": "The widget is disabled for this site."
+  },
+  "menuSelected": {
+    "message": "Clear selected categories"
+  },
+  "widgetLabel": {
+    "message": "Clear site data"
+  },
+  "widgetBusy": {
+    "message": "Cleaning…"
+  },
+  "widgetUnavailable": {
+    "message": "Extension unavailable"
+  }
+}
