@@ -92,6 +92,16 @@ label { cursor: pointer; }
 .ip output { color: var(--text); font: 11.5px ui-monospace, "Cascadia Mono", Consolas, monospace; user-select: text; white-space: nowrap; }
 .ip-place { display: flex; align-items: center; gap: 6px; min-width: 0; margin-left: auto; }
 #ip-location { overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+#ip-lookup { margin-top: 4px; }
+#ip-lookup[hidden] { display: none; }
+.lookup input {
+  flex: 1 1 15ch; min-width: 15ch; padding: 2px 0; border: 0; outline: 0; background: none;
+  color: var(--text); font: 11.5px ui-monospace, "Cascadia Mono", Consolas, monospace;
+}
+.lookup input:focus-visible { outline: 0; box-shadow: none; }
+.lookup input::placeholder { color: var(--muted); font-family: inherit; }
+#lookup-location { flex: 0 1 auto; max-width: 55%; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+#lookup-location.error { color: var(--danger); }
 .badge {
   flex: none; padding: 1px 5px; border-radius: 5px;
   background: var(--accent-soft); color: var(--accent);

@@ -74,7 +74,7 @@ const geoProviders = [
   { name: 'FreeIPAPI', url: 'https://free.freeipapi.com/api/v1/json/', fields: ['cityName', 'regionName', 'countryName', 'countryCode'] }
 ];
 
-async function showIpLocation(ip) {
+async function showIpLocation(ip, ui = { location: 'ip-location', country: 'ip-country', flag: 'ip-flag', globe: 'ip-globe' }, isCurrent = () => true) {
   let best = [];
   let bestCode = '';
   let bestScore = 0;
@@ -107,18 +107,22 @@ async function showIpLocation(ip) {
     }
   }
 
-  const location = byId('ip-location');
+  if (!isCurrent()) return;
+  const location = byId(ui.location);
   const text = [...new Set(best)].join(', ');
   location.textContent = text || t('regionUnavailable');
   location.title = text || failures.join('\n');
-  if (bestCode) {
-    byId('ip-country').textContent = bestCode;
-    byId('ip-country').hidden = false;
-    const flag = byId('ip-flag');
+  byId(ui.country).hidden = !bestCode;
+  if (!bestCode) {
+    byId(ui.flag).hidden = true;
+    byId(ui.globe).removeAttribute('hidden');
+  } else {
+    byId(ui.country).textContent = bestCode;
+    const flag = byId(ui.flag);
     // Flags are bundled with the extension; keep the globe if a code has no file.
     flag.addEventListener('load', () => {
       flag.hidden = false;
-      byId('ip-globe').setAttribute('hidden', '');
+      byId(ui.globe).setAttribute('hidden', '');
     }, { once: true });
     flag.src = 'flags/' + bestCode.toLowerCase() + '.svg';
     flag.title = countryNames.of(bestCode) || bestCode;
@@ -155,8 +159,79 @@ byId('copy-ip').addEventListener('click', async () => {
   setTimeout(() => use.setAttribute('href', '#i-copy'), 1500);
 });
 
+function parseIp(text) {
+  const value = text.trim().replace(/^\[|\]$/g, '');
+  if (/^\d{1,3}(\.\d{1,3}){3}$/.test(value)) return value.split('.').every(part => +part <= 255) ? value : '';
+  if (/^[0-9a-f:.]+$/i.test(value) && value.includes(':') && URL.parse('http://[' + value + ']')) return value;
+  return '';
+}
+
+const lookupUi = { location: 'lookup-location', country: 'lookup-country', flag: 'lookup-flag', globe: 'lookup-globe' };
+
+let lookupSeq = 0;
+async function lookupIp(text) {
+  clearTimeout(lookupTimer);
+  const seq = ++lookupSeq;
+  const location = byId('lookup-location');
+  const ip = parseIp(text);
+  byId('lookup-country').hidden = true;
+  byId('lookup-flag').hidden = true;
+  byId('lookup-globe').removeAttribute('hidden');
+  location.classList.toggle('error', !ip);
+  location.title = '';
+  if (!ip) {
+    location.textContent = t('lookupInvalid');
+    return;
+  }
+  location.textContent = t('ipRegionDetecting');
+  await showIpLocation(ip, lookupUi, () => seq === lookupSeq);
+}
+
+byId('ip-lookup').addEventListener('submit', event => {
+  event.preventDefault();
+  void lookupIp(byId('lookup-input').value);
+});
+
+// A stale result must not stay next to an edited address.
+let lookupTimer = 0;
+byId('lookup-input').addEventListener('input', () => {
+  clearTimeout(lookupTimer);
+  lookupSeq++;
+  byId('lookup-location').textContent = '';
+  byId('lookup-location').classList.remove('error');
+  byId('lookup-country').hidden = true;
+  byId('lookup-flag').hidden = true;
+  byId('lookup-globe').removeAttribute('hidden');
+  // Manual typing: look up as soon as the address is complete. A last octet of 3 digits
+  // cannot grow, so it goes at once; otherwise wait a moment in case more digits follow.
+  const text = byId('lookup-input').value.trim();
+  if (!parseIp(text)) return;
+  const final = /^\d+(\.\d+){2}\.\d{3}$/.test(text);
+  lookupTimer = setTimeout(() => void lookupIp(text), final ? 0 : 600);
+});
+
+// Result right after pasting (Ctrl+V or context menu).
+byId('lookup-input').addEventListener('paste', event => {
+  const text = event.clipboardData?.getData('text') ?? '';
+  if (!text.trim()) return;
+  event.preventDefault();
+  byId('lookup-input').value = text.trim();
+  void lookupIp(text);
+});
+
+byId('lookup-paste').addEventListener('click', async () => {
+  try {
+    const text = (await navigator.clipboard.readText()).trim();
+    byId('lookup-input').value = text;
+    void lookupIp(text);
+  } catch {
+    showStatus(t('pasteFailed'), 'error');
+  }
+});
+
 function updateIpBar() {
   byId('ip-bar').hidden = !settings?.showIp;
+  byId('ip-lookup').hidden = !settings?.showIp;
   if (settings?.showIp && !ipLoaded) void showPublicIp();
 }
 

@@ -436,5 +436,20 @@
   },
   "widgetUnavailable": {
     "message": "Расширение недоступно"
+  },
+  "lookupPlaceholder": {
+    "message": "Проверить любой IP, например 8.8.8.8"
+  },
+  "lookupLabel": {
+    "message": "IP для проверки"
+  },
+  "lookupInvalid": {
+    "message": "Некорректный IP-адрес"
+  },
+  "lookupPaste": {
+    "message": "Вставить из буфера и проверить"
+  },
+  "pasteFailed": {
+    "message": "Не удалось прочитать буфер обмена"
   }
 }

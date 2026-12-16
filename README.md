@@ -13,7 +13,7 @@ Chrome extension (Manifest V3, Chrome 132+) that clears cookies and storage of t
 - Exclusions, cleanup on closing the last tab of a site, subdomain cookies, floating button on chosen sites
 - Hotkey (Alt+Shift+K) and context menus
 - Light / dark / system theme
-- Optional public IP and region block (can be disabled)
+- Optional public IP and region block, with a quick lookup: paste any IP to see its country (can be disabled)
 
 ## Install from source / Установка из исходников
 

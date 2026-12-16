@@ -436,5 +436,20 @@
   },
   "widgetUnavailable": {
     "message": "Extension unavailable"
+  },
+  "lookupPlaceholder": {
+    "message": "Check any IP, e.g. 8.8.8.8"
+  },
+  "lookupLabel": {
+    "message": "IP to check"
+  },
+  "lookupInvalid": {
+    "message": "Invalid IP address"
+  },
+  "lookupPaste": {
+    "message": "Paste and check"
+  },
+  "pasteFailed": {
+    "message": "Could not read the clipboard"
   }
 }

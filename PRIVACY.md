@@ -20,7 +20,7 @@ Last updated: 2026-12-08
 The only requests the extension makes are for the optional block "Show IP and region" (on by default, can be turned off in Settings → Interface; when it is off, no requests are made):
 
 1. `https://api64.ipify.org` — returns your public IP address. This service necessarily sees your IP address because you connect to it.
-2. `https://api.ip.sb` and, if it gives no answer, `https://free.freeipapi.com` — receive your public IP address in the URL and return an approximate city, region and country.
+2. `https://api.ip.sb` and, if it gives no answer, `https://free.freeipapi.com` — receive your public IP address in the URL and return an approximate city, region and country. The same services also receive an IP address you type into the lookup field yourself.
 
 The requests carry no cookies, no referrer and **no address or content of the websites you visit**. The answers are shown in the popup and are not stored. These services process data under their own privacy policies. The country flag is bundled with the extension and the site icon comes from Chrome's local cache, so no other requests are made.
 
@@ -30,7 +30,8 @@ The requests carry no cookies, no referrer and **no address or content of the we
 - `scripting`, `activeTab` and access to `http://*/*` and `https://*/*` — clear Local/Session Storage inside the page, count stored items, show the optional floating button on sites you chose, and clean after a tab closes or by hotkey/menu on any site you choose to clean. The extension acts only on a site when you ask it to (popup, hotkey, context menu, floating button) or when you enabled automatic options for it;
 - `storage` — settings and snapshots (see above);
 - `contextMenus` — cleanup entries in the page and the toolbar-icon context menus;
-- `favicon` — show the site's icon from Chrome's local cache.
+- `favicon` — show the site's icon from Chrome's local cache;
+- `clipboardRead` — read the clipboard only when you press the Paste button in the IP lookup field; the text is never stored or sent anywhere except as the IP you asked to check.
 
 Incognito mode is not supported.
 
@@ -58,7 +59,7 @@ Changes to this policy are published in this file with a new date.
 Единственные запросы расширения нужны необязательному блоку «Показывать IP и регион» (включён по умолчанию, отключается в Настройки → Интерфейс; при выключении запросы не выполняются):
 
 1. `https://api64.ipify.org` — возвращает ваш публичный IP-адрес. Этот сервис неизбежно видит ваш IP, так как вы к нему обращаетесь.
-2. `https://api.ip.sb` и, если ответа нет, `https://free.freeipapi.com` — получают ваш публичный IP в адресе запроса и возвращают примерные город, регион и страну.
+2. `https://api.ip.sb` и, если ответа нет, `https://free.freeipapi.com` — получают ваш публичный IP в адресе запроса и возвращают примерные город, регион и страну. Им же уходит IP, который вы сами вводите в строку проверки.
 
 В запросах нет cookies и заголовка Referer, **нет адресов и содержимого посещаемых вами сайтов**. Ответы показываются в меню и не сохраняются. Эти сервисы обрабатывают данные по собственным политикам конфиденциальности. Флаг страны встроен в расширение, значок сайта берётся из локального кэша Chrome, поэтому других запросов нет.
 
@@ -68,7 +69,8 @@ Changes to this policy are published in this file with a new date.
 - `scripting`, `activeTab` и доступ к `http://*/*` и `https://*/*` — очистка Local/Session Storage внутри страницы, подсчёт записей, необязательная плавающая кнопка на выбранных сайтах, очистка после закрытия вкладки и по горячей клавише/из меню на сайте, который вы решили очистить. Расширение действует на сайт только по вашей команде (меню, горячая клавиша, контекстное меню, плавающая кнопка) или если вы включили для него автоматические опции;
 - `storage` — настройки и снимки (см. выше);
 - `contextMenus` — пункты очистки в контекстных меню страницы и значка;
-- `favicon` — показ значка сайта из локального кэша Chrome.
+- `favicon` — показ значка сайта из локального кэша Chrome;
+- `clipboardRead` — чтение буфера обмена только при нажатии кнопки «Вставить» в строке проверки IP; текст нигде не сохраняется и уходит только как IP, который вы просите проверить.
 
 Режим инкогнито не поддерживается.
 
